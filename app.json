@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "LakeSafe",
+    "slug": "lakesafe",
+    "scheme": "lakesafe",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "icon": "./assets/app-icon.png",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "org.lakesafeinitiative.app",
+      "infoPlist": {
+        "LSApplicationQueriesSchemes": [
+          "mailto"
+        ],
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "org.lakesafeinitiative.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#FFFFFF"
+      }
+    },
+    "plugins": [
+      "expo-status-bar",
+      "expo-font",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/lakesafe-logo.png",
+          "imageWidth": 220,
+          "resizeMode": "contain",
+          "backgroundColor": "#FFFFFF"
+        }
+      ],
+      "expo-web-browser"
+    ],
+    "extra": {
+      "contentSource": "https://lakesafeinitiative.org"
+    }
+  }
+}
