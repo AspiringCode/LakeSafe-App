@@ -1,4 +1,4 @@
-# LakeSafe feedback backend
+# LakeSafe feedback backend-AI generated Readme
 
 The app's Feedback screen POSTs to a small Cloudflare Worker. The Worker validates each message, applies abuse limits and stores it in a private Cloudflare D1 (SQLite) database. The app reports success only after the Worker confirms the message was stored.
 
