@@ -1,5 +1,9 @@
 # LakeSafe
 
+## AI disclosure
+
+I used AI to create the visuals for the LakeSafe mobile app.
+
 The LakeSafe Initiative water-safety app for iOS and Android, built with Expo SDK 58.
 
 ## Run
